@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f4f0e8;
+  --ink: #171717;
+  --paper: #fbfaf7;
+  --moss: #707a62;
+  --clay: #b8735f;
+  --line: rgba(23, 23, 23, 0.18);
+}
+
+html { scroll-behavior: auto; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, blockquote {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+img { max-width: 100%; }
+::selection { background: #C9BDF5; }
+:focus-visible { outline: 2px solid #7899D5; outline-offset: 3px; }
+
+.booking-select {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23252C46' stroke-width='1.5'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.5rem center;
+  background-size: 1rem;
+}
+
+.booking-select option {
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+.booking-field:focus-visible {
+  outline: none;
+  outline-offset: 0;
+  border-bottom-width: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
